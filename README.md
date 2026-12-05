@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.8.1.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.8.1.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -205,7 +205,11 @@ Valores em reais. As partes ficam nas **abas** do topo; o painel da esquerda esc
 - **Categorias:** as prontas (Alimentação, Mercado, Transporte, Moradia, Contas da casa, Saúde, Educação, Lazer, Compras, Assinaturas, Salário, Renda extra, Outros) e as suas, com **ícone**, cor e **limite por mês** (aviso a partir de 80%). Arraste para mudar a ordem.
 - **Cartões:** fechamento e vencimento, limite e quanto está disponível (conta o que falta pagar de cada fatura: o pagamento de uma fatura antiga não libera o limite das outras), **fatura de cada mês** (aberta, fechada, paga ou vencida), compras **parceladas** distribuídas nas faturas seguintes, **Pagar fatura** (em partes também; o pagamento não conta como gasto de novo). A compra conta no mês da fatura. Arquivar cartões.
 - **Contas fixas:** aluguel, internet, assinaturas, salário, mensais ou anuais, com início, fim e lembrete. Atrasadas e vencimentos do mês aparecem em destaque; **Pagar** (ou **Receber**) vira lançamento, e dá para desfazer.
-- **Empréstimos:** quem pegou, valor emprestado, data, vencimento e juros (em % ou pelo total a receber). **À vista ou parcelado** (2 a 60 parcelas mensais, valor calculado ou digitado). Cada parcela tem status (paga, em aberto, atrasada), lembrete e **Receber parcela** com 1 toque; pagamentos a mais ou adiantados abatem as próximas. O app mostra lucro, recebido, saldo e se está **em dia, atrasado ou quitado**; filtre por situação e agrupe por mês do vencimento ou do empréstimo.
+- **Empréstimos:** quem pegou, valor emprestado, data, vencimento e juros (em % ou pelo total a receber). **À vista ou parcelado** (2 a 60 parcelas mensais, valor calculado ou digitado, com os vencimentos mostrados no formulário). Cada empréstimo tem uma **régua de parcelas**: um pedaço por parcela, que vai enchendo conforme o pagamento chega (verde paga, laranja paga em parte, vermelho atrasada, azul a vencer).
+  - **Receber** (na linha, no detalhe ou na própria parcela) abre com o valor que falta da parcela e você troca se ele pagou outro valor; atalhos *Parcela N* e *Tudo*. Antes de salvar, o app mostra o que o pagamento faz ("Parcela 1: fica paga", "Parcela 2: +R$ 200,00, falta R$ 400,00", ou o que passa do total, que vira lucro).
+  - **Pagando aos poucos:** o valor entra na parcela mais antiga até completar; a parcela mostra **"Pago em parte · falta R$ X"** e a lista de pagamentos que entraram nela (dia e valor; um pagamento que fechou uma parcela e começou a outra aparece nas duas, como "R$ 200,00 de R$ 600,00"). Atrasado com parte paga aparece em laranja ("Pago em parte, atrasado há N dias"), separado de quem não pagou nada. Toque num pagamento para editar ou excluir.
+  - **Dividir parcela** (no ⋯ da parcela): em 2, 3 ou 4 partes, cada uma com seu dia e valor (a última completa o resto). Cada parte só fica atrasada depois do dia dela e tem seu lembrete. Marque *Dividir as próximas parcelas do mesmo jeito* para fazer o mesmo em todas as que faltam. **Juntar partes** desfaz. Mudar o total, o número de parcelas ou o 1º vencimento junta tudo de novo (o formulário avisa).
+  - O detalhe mostra quanto falta em destaque, lucro, juros recebidos e data do empréstimo; a lista mostra se está **em dia, atrasado ou quitado**, quantas parcelas foram pagas e a próxima. Filtre por situação e agrupe por mês do vencimento ou do empréstimo.
 - **Caixinhas:** metas de dinheiro guardado (viagem, reserva…) com nome, **ícone**, cor, meta e data-alvo. Barra de progresso, quanto falta e **quanto guardar por mês** para chegar na data. **Guardar** e **Retirar** não contam como receita nem despesa. Arquivar e restaurar.
 - **Relatórios:** gastos por categoria (rosca); **receitas × despesas** dos últimos 6 meses em **Geral** ou **Detalhado** (por categoria), com os **juros dos empréstimos** como parte separada; saldo dos meses; **ganhos por origem** (todos, juros de empréstimos, contas fixas recebidas, lançamentos avulsos ou uma categoria de receita, com total e média dos 6 meses); **comparação entre dois meses** por categoria; resumo dos empréstimos; total guardado nas caixinhas.
 - Contas, faturas, cobranças de empréstimo e parcelas aparecem no **Calendário**, no **widget** e nos **lembretes**.
