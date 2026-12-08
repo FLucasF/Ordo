@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.3.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.4.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.3.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.4.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -90,6 +90,7 @@ Se aparecer um aviso do **Play Protect** ("app desconhecido"), toque em **Mais d
 - **Ordenar e agrupar** (botão ⇅): agrupar por lista, data, prioridade, etiqueta ou sem grupo; ordenar por data, prioridade, título, criação, modificação ou personalizado; mostrar ou esconder concluídas e detalhes.
 - **Lixeira:** apagadas ficam lá até você restaurar ou excluir de vez; **Esvaziar lixeira** apaga todas.
 - **Atividades:** o histórico de cada tarefa e de cada lista (criada, concluída, data mudada, movida…).
+- **Quando foi feito:** o que foi concluído mostra a hora, pequeno e em cinza: **✓ Hoje, 07:12**, **✓ Ontem, 22:40**, **✓ Seg, 08:05**. Isso vale para tarefas, itens de checklist e hábitos. Uma tarefa **que se repete** mostra quando a última vez foi feita: se ela aparece em Hoje com "✓ Ontem, 22:40", a de hoje ainda falta. No detalhe aparece "Concluída: …" ou "Última vez: …", e numa nota, "Editada: …". Dá para esconder em *Configurações → Aparência → Quando foi feito*.
 - **Modelos de tarefa:** salve uma tarefa como modelo (conteúdo, checklist, etiquetas) e crie novas a partir dele. Já vêm prontos "Tarefas antes do trabalho", "Daily record", "Coisas para embalar para viajar", "Revisão Semanal", "Nota de leitura" e "Nota de Reunião".
 - **Tarefas sugeridas** em Hoje (💡): atrasadas, próximas e sem data, com **+** para trazer para hoje.
 
@@ -129,7 +130,7 @@ Escreva tudo no título e o app entende:
 - **Lembretes:** na hora, 5 ou 30 minutos antes, 1 hora antes, 1 dia antes, no dia às 9h, 1/2/3 dias ou 1 semana antes às 9h, no fim, ou personalizado. Vários por tarefa.
 - Os avisos chegam **com o app fechado**, com os botões **Concluído** e **Adiar 15 min**. Com o app aberto, aparece um pop-up com **Adiar** (15 min, 30 min, 1h, 3h, hoje à noite, amanhã, personalizado), **Concluído** e **Dispensar**.
 - **Lembrete constante:** a notificação fica até você agir. **Notificações diárias:** um resumo por dia, no horário que você escolher, com as tarefas de hoje.
-- **Repetição:** diária, semanal, mensal, anual, dias úteis ou **Personalizado**: a cada N dias/semanas/meses/anos, com os **dias da semana em botões** (e atalhos "Dias úteis", "Fim de semana", "Todos"), "no dia N", "na primeira/última sexta", "primeiro/último dia útil", **datas específicas** escolhidas no calendário, e **pular fins de semana**. Repete **pela data de vencimento** ou **pela data de conclusão**. Termina nunca, numa data ou depois de N vezes. Ao concluir (ou pular) uma ocorrência, a próxima volta com as **subtarefas e a checklist por fazer**.
+- **Repetição:** diária, semanal, mensal, anual, dias úteis ou **Personalizado**: a cada N dias/semanas/meses/anos, com os **dias da semana em botões** (e atalhos "Dias úteis", "Fim de semana", "Todos"), "no dia N", "na primeira/última sexta", "primeiro/último dia útil", **datas específicas** escolhidas no calendário, e **pular fins de semana**. Repete **pela data de vencimento** ou **pela data de conclusão**. Termina nunca, numa data ou depois de N vezes. Ao concluir (ou pular) uma ocorrência, a próxima volta com as **subtarefas e a checklist por fazer**. O **Desfazer** de concluir volta para a ocorrência de antes, com a checklist como estava.
 
 ### Visualizações
 
@@ -151,6 +152,10 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 - Visualizações **Dia**, **Semana**, **Vários dias**, **Várias semanas**, **Mês**, **Ano** e **Agenda**, nos estilos **Moderno** ou **Clássico**.
 - **Criar e mover:** clique num horário para o cartão de criar (com **Mais opções** para a página completa); arraste para criar com duração, mover ou esticar; **Ctrl/Alt** ao arrastar copia. Ao mover aparece **Salvo** com **Desfazer** (tecla `Z`). Em tarefas que se repetem, editar, mover ou apagar pergunta: **Somente esta**, **Esta e as seguintes** ou **Todas**.
 - **Popup de detalhes** ao clicar; o botão direito tem abrir, concluir, duplicar, deletar e cores.
+- **Tarefa, Evento ou Nota:** o cartão de criar (e o **+** no celular) começa com essa escolha, e lembra a última enquanto o app está aberto.
+  - **Evento** fica **só no calendário**: não aparece em Hoje, Próximos 7 dias, nas listas, na Matriz nem na busca de tarefas, e não tem "concluir". Serve para rotinas e compromissos (academia, aula, consulta).
+  - Tem dia, horário, **repetição**, cor (verde se você não escolher outra), **lembrete** (em cada repetição, sem os botões Concluído/Adiar) e descrição.
+  - No calendário aparece com o ícone 📅. No popup de detalhes, **⋮ → Transformar em tarefa** (ou, numa tarefa sem subtarefas, **Transformar em evento**), com Desfazer.
 - **Cores e rótulos:** escolha a cor da tarefa (arco-íris **+** para qualquer cor) e dê nome às cores no ✎ ("Faculdade", "Academia").
 - **Insights de tempo:** horas do período por rótulo, lista, etiqueta ou tipo, e horas por dia.
 - **Painel da esquerda:** mini calendário, **listas como calendários** (caixa para mostrar/esconder), outros calendários e "Organizar tarefas" para arrastar as sem data.
@@ -178,7 +183,7 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 ### Hábitos
 
 - Crie da **galeria** (Vida, Saúde, Exercício, Mente: 60 prontos) ou do zero, com **ícone** (emoji), **cor**, frase motivacional, frequência (diária, X vezes por semana, a cada N dias), meta (**conquistar tudo** ou **uma quantidade**, com unidade e passo), modo de marcar (automático, manual, completar tudo), data de início, dias de meta, **seção** (manhã, tarde, noite, outros ou uma sua), **etiquetas** (as mesmas das tarefas, mostradas ao lado dos totais) e lembretes.
-- Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota).
+- Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota). Ao lado dos totais (e em Hoje) aparece o **último check-in**, como **✓ Ontem, 21:55**, e passar o mouse num círculo mostra a hora daquele dia.
 - **Detalhe:** registros do mês, total de check-ins, taxa mensal, sequência atual, **mapa do ano**, log com os pensamentos de cada check-in.
 - **Arraste** pela alça (⠿) para mudar a ordem dentro da seção (na visão em lista, sem filtro de dia nem ordenação por status).
 - Mostrar em "Hoje" e "Próximos 7 dias" (lá, só o círculo marca; tocar no nome não sai da lista), ordenar por status, visão em cartão ou lista, arquivar, **exportar** (CSV).
@@ -273,7 +278,7 @@ Diário do que você comeu, com a **Tabela TACO** (NEPA/Unicamp, 4ª edição: 5
 - **Temas prontos:** Padrão, Estudos, Trabalho, Noite, Natureza, Praia e Aconchego (cores, fundo e estilo de uma vez; tudo continua editável).
 - **Papel de parede:** 8 degradês (Amanhecer, Pôr do sol, Oceano, Floresta, Lavanda, Noite, Pêssego, Menta) ou uma **imagem sua**, com controle para **escurecer/clarear** e prévia ao vivo. Aparece atrás das listas, do Calendário e dos módulos.
 - **Fundo por lista e por área:** a lista usa o dela, senão o da lista-mãe, senão o da área, senão o do app ("Nenhum" deixa a lista lisa).
-- **Exibição:** contagem na barra lateral, **cor da lista** como faixa nas tarefas, estilo das concluídas (padrão ou riscado), mini calendário na barra lateral.
+- **Exibição:** contagem na barra lateral, **cor da lista** como faixa nas tarefas, estilo das concluídas (padrão ou riscado), **quando foi feito** (a hora do que foi concluído), mini calendário na barra lateral.
 
 ### Widget de calendário (Android)
 
