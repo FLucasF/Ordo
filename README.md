@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.4.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.5.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.4.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.5.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -119,7 +119,7 @@ Escreva tudo no título e o app entende:
   - o botão **A** mostra a **barra de formatação** (título, negrito, itálico, sublinhado, tachado, hora, link, código);
   - **Escrita imersiva** esconde o resto da tela para escrever.
 - **Anexos:** **… → Carregar anexo**, ou **arraste arquivos** do Explorador (Windows). **Imagens aparecem na própria tarefa** como prévia; clicar abre em tela cheia, com zoom (Esc fecha). O **⋯** do anexo tem abrir no app do sistema, baixar e deletar.
-- **Rodapé:** o nome da lista (clique para mover), **+ Etiqueta**, **+ Subtarefa**, a barra de formatação (**A**), comentários e o **⋯**. As etiquetas da tarefa aparecem embaixo do texto (clique para editar). O painel fica só para o conteúdo da tarefa: as **subtarefas** aparecem na lista, embaixo da tarefa mãe, com a setinha para abrir e fechar (também em Hoje e nos outros dias, quando não têm data própria).
+- **Rodapé:** o nome da lista (clique para mover), **+ Etiqueta**, **+ Subtarefa**, a barra de formatação (**A**), comentários e o **⋯**. As etiquetas da tarefa aparecem embaixo do texto (clique para editar). O painel fica só para o conteúdo da tarefa: as **subtarefas** aparecem na lista, embaixo da tarefa mãe, com a setinha para abrir e fechar (também em Hoje e nos outros dias, quando não têm data própria). As **concluídas continuam embaixo da tarefa mãe**, riscadas e com a hora, depois das que faltam, mesmo com "Esconder concluídas". As tarefas que você deixa abertas continuam abertas quando o app é reaberto.
 - A **caixa de texto** é grande desde o começo e cresce com o que você escreve; clicar no espaço vazio leva o cursor para o fim do texto, e a tela acompanha enquanto você digita.
 - **Comentários** com texto, emojis e imagens.
 - **Informações** de uma nota: palavras, caracteres, criada e modificada.
@@ -185,7 +185,7 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 - Crie da **galeria** (Vida, Saúde, Exercício, Mente: 60 prontos) ou do zero, com **ícone** (emoji), **cor**, frase motivacional, frequência (diária, X vezes por semana, a cada N dias), meta (**conquistar tudo** ou **uma quantidade**, com unidade e passo), modo de marcar (automático, manual, completar tudo), data de início, dias de meta, **seção** (manhã, tarde, noite, outros ou uma sua), **etiquetas** (as mesmas das tarefas, mostradas ao lado dos totais) e lembretes.
 - Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota). Ao lado dos totais (e em Hoje) aparece o **último check-in**, como **✓ Ontem, 21:55**, e passar o mouse num círculo mostra a hora daquele dia.
 - **Detalhe:** registros do mês, total de check-ins, taxa mensal, sequência atual, **mapa do ano**, log com os pensamentos de cada check-in.
-- **Arraste** pela alça (⠿) para mudar a ordem dentro da seção (na visão em lista, sem filtro de dia nem ordenação por status).
+- **Arraste** pela alça (⠿) para mudar a ordem dentro da seção. Com **Ordenar por status**, a ordem muda entre os que faltam ou entre os feitos. Na **visão em cartão**, arraste o cartão (no celular, segure e arraste; soltar sem mover abre o menu). Em **Hoje**, os hábitos seguem essa mesma ordem.
 - Mostrar em "Hoje" e "Próximos 7 dias" (lá, só o círculo marca; tocar no nome não sai da lista), ordenar por status, visão em cartão ou lista, arquivar, **exportar** (CSV).
 - **Hábito em destaque no menu:** no celular, é o primeiro botão da gaveta ☰, com o progresso do dia ("4 de 12 hoje"); no Windows, o ícone fica sempre colorido na barra.
 
