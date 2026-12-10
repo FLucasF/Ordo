@@ -16,7 +16,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 - [Todas as funcionalidades](#todas-as-funcionalidades)
   - [Tarefas e listas](#tarefas-e-listas) · [Adição rápida](#adição-rápida) · [Detalhe da tarefa](#detalhe-da-tarefa) · [Lembretes e repetição](#lembretes-e-repetição) · [Visualizações](#visualizações) · [Smart lists, filtros e etiquetas](#smart-lists-filtros-e-etiquetas) · [Seleção em lote](#seleção-em-lote)
   - [Calendário](#calendário) · [Matriz de Eisenhower](#matriz-de-eisenhower) · [Foco (Pomodoro)](#foco-pomodoro) · [Hábitos](#hábitos) · [Contagem regressiva e painel do projeto](#contagem-regressiva-e-painel-do-projeto)
-  - [Finanças](#finanças) · [Dieta](#dieta) · [Diário](#diário) · [Resumo](#resumo) · [Estatísticas](#estatísticas)
+  - [Finanças](#finanças) · [Dieta](#dieta) · [Estudos (editais)](#estudos-editais) · [TAF (testes físicos)](#taf-testes-físicos) · [Diário](#diário) · [Resumo](#resumo) · [Estatísticas](#estatísticas)
   - [Busca, paleta e atalhos](#busca-paleta-e-atalhos) · [Ícones (emojis)](#ícones-emojis) · [Aparência e idioma](#aparência-e-idioma)
   - [Widget do celular](#widget-de-calendário-android) · [Mini calendário do PC](#mini-calendário-windows) · [Segundo plano, notificações e sons](#segundo-plano-notificações-e-sons) · [Configurações](#configurações)
 - [Backup e troca de aparelho](#backup-e-troca-de-aparelho)
@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.9.5.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.10.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.9.5.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.10.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -238,10 +238,31 @@ Diário do que você comeu, com a **Tabela TACO** (NEPA/Unicamp, 4ª edição: 5
 - **Plano** (aba): o cardápio base refeição por refeição, com variações por **dia da semana**, total do plano do dia.
 - **Adesão:** por item do plano (como planejado = 100%, quantidade ou alimento trocado = 50%, pulado = 0%) combinada com a meta de calorias; média da semana e do mês e **calendário de calor**.
 
+### Estudos (editais)
+
+Para quem estuda para concurso ou prova: o edital vira um plano com o progresso de cada assunto.
+
+- **Edital:** nome, **data da prova** ou uma **contagem regressiva** (dá para criar uma na hora; se ela tiver lista ou pasta, o ⋯ abre o **painel do projeto**), **meta de acertos** (70% por padrão), cor e as **etapas de domínio** do seu jeito (por padrão: Teoria, Resumos e cartões, Questões, Revisões). Arquive os editais antigos.
+- **Disciplinas:** ícone, cor e, se quiser, o **peso** ou o **nº de questões na prova**, para o progresso **ponderado** (sem nenhum dos dois, vale 1). Pode vincular uma **lista** de tarefas.
+- **Tópicos:** **cole o conteúdo do edital**, um assunto por linha: cada linha vira um tópico (marcadores como "-" e "•" saem, a numeração fica). Toque no círculo para passar de **não iniciado** → **em estudo** → **concluído**; os concluídos ficam apagados e riscados. Os pontinhos mostram as etapas feitas.
+- **Tópico aberto:** situação, etapas, **Registrar questões** (resolvidas, acertos, dia e observação; a % fica **vermelha abaixo da meta**), **Revisei hoje**, **horas líquidas** e **Focar agora** (abre o Foco já ligado ao tópico), **tarefa** e **lista** vinculadas, mudar de disciplina e anotações.
+- **Horas líquidas** vêm das sessões do **Foco**: iniciadas no tópico, na tarefa vinculada (e subtarefas), nas tarefas da lista vinculada ao tópico ou, por último, da lista da disciplina. Cada sessão conta uma vez só.
+- **Painel do edital:** % concluído (e ponderado), **dias restantes**, tópicos concluídos, horas líquidas, média de acertos e a meta; um card por disciplina com barra, % de acertos e horas.
+- **Filtros rápidos:** Todos, Pendentes, Em andamento, Baixo aproveitamento e Concluídos.
+
+### TAF (testes físicos)
+
+Acompanhe as provas de um teste de aptidão física até chegar ao índice.
+
+- **Prova:** escolha um **modelo pronto** (corrida de 2.400 m, Cooper 12 min, barra fixa, barra estática, abdominal, flexão, corrida de 50 m, natação 50 m, shuttle run, prancha, salto em distância, supino) ou comece em branco. Defina o **tipo de medida** (tempo em que **menor é melhor**, tempo em que **maior é melhor**, repetições, distância ou carga), o **mínimo** exigido, um **alvo** opcional, a **data** ou uma contagem regressiva e, se quiser, um **hábito** de treino ou uma **tarefa** vinculada.
+- **Marcas:** resultado, dia, **Treino** ou **Avaliação** e observação. Tempo pode ser digitado como `12:30`, `1:02:03`, `11'45"` ou em segundos (`8,4`). O formulário já diz se a marca passa do mínimo.
+- **Cards:** melhor marca, última, mínimo e alvo, **barra de progresso** e quanto falta para o mínimo ou para o alvo, com os dias até a prova.
+- **Detalhe:** **gráfico de evolução** com linhas tracejadas do **mínimo** (vermelha) e do **alvo** (verde), o **recorde** com troféu e o histórico completo (⋯ para editar ou deletar, com Desfazer).
+
 ### Diário
 
 - **Dia:** **humor** (5 rostos), **energia** (1 a 5), **meta principal de amanhã** e **notas do dia** com o mesmo editor das tarefas (formatação, imagens, anexos, vínculos `[[`). Tudo salva sozinho. ‹ ›, "Hoje" e calendário para trocar de dia; a lixeira apaga a entrada (com Desfazer).
-- **Resumo do dia** automático: tarefas concluídas, hábitos feitos, calorias (contra a meta, se houver), minutos de foco e **finanças** (entrou, saiu e saldo do dia; aparece sempre que Finanças está ligada). Cada linha abre o módulo dela.
+- **Resumo do dia** automático: tarefas concluídas, hábitos feitos, calorias (contra a meta, se houver), minutos de foco, **estudos** (questões e % de acertos, tópicos concluídos, revisões), **marcas do TAF** e **finanças** (entrou, saiu e saldo do dia; aparece sempre que Finanças está ligada). Cada linha abre o módulo dela.
 - No Windows, a página do dia tem **barra de rolagem** sempre visível, e a caixa de notas cresce com o texto.
 - **Linha do tempo:** as entradas com humor, energia e trecho; **busca** por palavra (sem acento) e **filtros** por humor e energia.
 - **Calendário:** cada dia colorido pelo humor, com **gráficos** de humor e energia no mês.
@@ -258,6 +279,8 @@ Diário do que você comeu, com a **Tabela TACO** (NEPA/Unicamp, 4ª edição: 5
 - **Tarefas:** concluídas por dia, semana ou mês; taxa de conclusão; no prazo, atrasadas e não concluídas; por lista, etiqueta, prioridade e tarefa.
 - **Foco:** curvas de Pomos e duração, detalhes, tendências, linha do tempo da semana, horários mais concentrados e grade anual.
 - **Hábitos:** status semanal.
+- **Estudos:** últimos 30 dias (questões, aproveitamento, horas e tópicos concluídos), questões e minutos de estudo por dia e cada disciplina com progresso, acertos e horas.
+- **TAF:** provas no índice, marcas e avaliações dos últimos 30 dias e a situação de cada prova.
 
 ### Busca, paleta e atalhos
 
@@ -308,7 +331,7 @@ Ligue em *Configurações → Notificações → **Mini calendário*** (interrup
 Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 
 - **Conta:** conta local; **Sincronizar aparelhos**; **Gerar Backup** e **Importar backups locais**; **Backups automáticos** com **Restaurar**; **Exportar para Excel** e **Importar do Excel**.
-- **Funcionalidades:** ligar e desligar Calendário, Matriz, Hábitos (e suas configurações), Foco, Contagem regressiva, Finanças, Dieta e Diário.
+- **Funcionalidades:** ligar e desligar Calendário, Matriz, Hábitos (e suas configurações), Foco, Contagem regressiva, Finanças, Dieta, Estudos, TAF e Diário.
 - **Lista inteligente:** mostrar, esconder ou mostrar só se não estiver vazia, para cada smart list, Etiquetas e Filtros.
 - **Notificações:** notificações diárias e horário, lembrete constante, som do lembrete, bandeja, iniciar com o Windows e o interruptor do mini calendário.
 - **Data e hora:** formato de data (31/12/2026, 12/31/2026 ou 2026/12/31), 24 ou 12 horas, início da semana, números da semana, escolher fuso ao definir a hora.
@@ -324,7 +347,7 @@ Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 
 - **Configurações → Conta → Gerar Backup** salva um `.zip` com tudo, inclusive anexos e imagens. Em **Importar backups locais**, esse arquivo substitui os dados do aparelho (o app pede confirmação).
 - **Backups automáticos:** o app faz sozinho uma cópia por dia, sem os anexos, e guarda as 7 mais recentes. Elas ficam listadas em *Configurações → Conta → Backups automáticos*, com o botão **Restaurar**.
-- **Excel:** *Configurações → Conta → Exportar para Excel* gera uma planilha com uma aba por módulo (Tarefas, Hábitos, Lançamentos, Cartões, Faturas pagas, Empréstimos, Recebimentos, Caixinhas, Movimentações, Dieta, Diário), com datas e valores em reais formatados. **Importar do Excel** traz **tarefas e lançamentos** (da planilha exportada ou de uma sua com as mesmas colunas), mostra uma **prévia** com os erros antes, **só acrescenta** e faz uma cópia de segurança antes.
+- **Excel:** *Configurações → Conta → Exportar para Excel* gera uma planilha com uma aba por módulo (Tarefas, Hábitos, Lançamentos, Cartões, Faturas pagas, Empréstimos, Recebimentos, Caixinhas, Movimentações, Dieta, Diário, Estudos, TAF), com datas e valores em reais formatados. **Importar do Excel** traz **tarefas e lançamentos** (da planilha exportada ou de uma sua com as mesmas colunas), mostra uma **prévia** com os erros antes, **só acrescenta** e faz uma cópia de segurança antes.
 - **Sincronia automática (pelo Wi-Fi):** ligue o celular e o PC uma vez, e eles ficam iguais sozinhos.
   1. Abra o Ordo nos dois, no mesmo Wi-Fi. Num deles, toque no avatar → **Sincronizar aparelhos** → **Ligar a outro aparelho** e escolha o outro na lista (ou digite o endereço dele).
   2. Os **dois mostram um número de 6 dígitos**. Confira se é o mesmo e toque em **Ligar** nos dois.
