@@ -186,6 +186,8 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 - Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota). Ao lado dos totais (e em Hoje) aparece o **último check-in**, como **✓ Ontem, 21:55**, e passar o mouse num círculo mostra a hora daquele dia.
 - **Detalhe:** registros do mês, total de check-ins, taxa mensal, sequência atual, **mapa do ano**, log com os pensamentos de cada check-in.
 - **Arraste** pela alça (⠿) para mudar a ordem dentro da seção. Com **Ordenar por status**, a ordem muda entre os que faltam ou entre os feitos. Na **visão em cartão**, arraste o cartão (no celular, segure e arraste; soltar sem mover abre o menu). Em **Hoje**, os hábitos seguem essa mesma ordem.
+- **Várias vezes por dia:** o hábito mostra um contador (3/8) e cada toque soma uma; segure para **Tirar uma**. Um hábito **Beber água** acompanha a água registrada na Dieta, com a mesma meta.
+- **Leituras:** livros e outras leituras com plano, meta de tempo por dia, anotações e ligações com tarefas e hábitos.
 - Mostrar em "Hoje" e "Próximos 7 dias" (lá, só o círculo marca; tocar no nome não sai da lista), ordenar por status, visão em cartão ou lista, arquivar, **exportar** (CSV).
 - **Hábito em destaque no menu:** no celular, é o primeiro botão da gaveta ☰, com o progresso do dia ("4 de 12 hoje"); no Windows, o ícone fica sempre colorido na barra.
 
@@ -234,6 +236,7 @@ Diário do que você comeu, com a **Tabela TACO** (NEPA/Unicamp, 4ª edição: 5
 - **Alimentos:** os seus (calorias, proteínas, carboidratos, gorduras e fibras por 100 g; **calorias em branco são calculadas pelos macros**: P×4 + C×4 + G×9) e a busca na TACO. **Medidas caseiras**: quantas quiser, nos seus alimentos e também nos da TACO.
 - **Metas** (⚙): calorias, proteínas, carboidratos e gorduras, com opção de calcular as calorias pelos macros.
 - **Meu gasto calórico** (🔥): altura, peso, idade, sexo e nível de atividade dão o **gasto em repouso** (metabolismo basal), quanto comer para **manter**, **perder** (cerca de 0,5 kg por semana) ou **ganhar** peso (cerca de 0,3 kg por semana), pela fórmula de Mifflin-St Jeor. **Usar como meta** leva o valor para a meta de calorias. É uma estimativa: um nutricionista ajusta para você. O resultado fica sempre à vista no Diário, em **Indicado para você** (ao lado dos Totais do dia; embaixo, no celular): calorias para manter, perder ou ganhar peso e a **água** do dia (35 ml por kg), cada uma com **Usar** para virar a meta. Sem o perfil, o quadro pede para preencher.
+- **Água:** cadastre as suas garrafas e copos (nome, volume e cor) em **Meus recipientes** e registre com um toque.
 - **Água** (no Diário): uma **garrafa** que vai esvaziando conforme você bebe, com a escala em ml e a porcentagem que falta. **Copo** (250 ml), **Garrafa** (500 ml) ou **Outra quantidade** (10 ml a 5.000 ml); toque num registro para mudar a quantidade ou deletar (com **Desfazer**). A **meta** (500 ml a 8.000 ml; em branco, 35 ml por kg do seu peso ou 2 litros) vale **do dia aberto em diante**: dá para aumentar aos poucos, e os dias anteriores ficam com a meta que tinham.
 - **Plano** (aba): o cardápio base refeição por refeição, com variações por **dia da semana**, total do plano do dia.
 - **Adesão:** por item do plano (como planejado = 100%, quantidade ou alimento trocado = 50%, pulado = 0%) combinada com a meta de calorias; média da semana e do mês e **calendário de calor**.
@@ -298,6 +301,7 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 
 - **Idioma:** Português ou Latina (*Configurações → Aparência → Idioma*). Os textos do próprio sistema (copiar, colar, seletores) ficam em português.
 - **Tema** claro, escuro ou seguindo o sistema; **11 séries de cores** e **cor personalizada**; estilo da interface **Plano** ou **Cartão**.
+- **Estilo:** 13 visuais para o app inteiro (Padrão, Bento, Neubrutalismo, Caderno, Linha do Tempo, Uma Coisa Por Vez, Jornada, Conversa, Terminal, Tinta, Vidro, Argila e Painel de Comando), em *Configurações → Aparência → Estilo*. No celular, cada estilo tem as próprias telas, o calendário e a barra de baixo, com o menu **Mais**.
 - **Temas prontos:** Padrão, Estudos, Trabalho, Noite, Natureza, Praia e Aconchego (cores, fundo e estilo de uma vez; tudo continua editável).
 - **Papel de parede:** 8 degradês (Amanhecer, Pôr do sol, Oceano, Floresta, Lavanda, Noite, Pêssego, Menta) ou uma **imagem sua**, com controle para **escurecer/clarear** e prévia ao vivo. Aparece atrás das listas, do Calendário e dos módulos.
 - **Fundo por lista e por área:** a lista usa o dela, senão o da lista-mãe, senão o da área, senão o do app ("Nenhum" deixa a lista lisa).
