@@ -4,7 +4,7 @@
 
 App pessoal de produtividade para **Windows** e **Android**, com o jeito de usar do TickTick e muito mais: tarefas, calendário, matriz de Eisenhower, Pomodoro, hábitos, contagem regressiva com painel de projeto, finanças, dieta, diário, resumo e estatísticas.
 
-Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para levar os dados de um aparelho para outro, use a sincronização pelo Wi-Fi ou o backup (veja [Backup e troca de aparelho](#backup-e-troca-de-aparelho)).
+Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a única consulta que o app faz sozinho é a de [versão nova](#configurações), que dá para desligar). Para levar os dados de um aparelho para outro, use a sincronização pelo Wi-Fi ou o backup (veja [Backup e troca de aparelho](#backup-e-troca-de-aparelho)).
 
 > Projeto pessoal e independente, sem ligação com o TickTick nem com a Appest. Nome e código são próprios; só o fluxo de uso foi inspirado no app original.
 
@@ -18,7 +18,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
   - [Calendário](#calendário) · [Matriz de Eisenhower](#matriz-de-eisenhower) · [Foco (Pomodoro)](#foco-pomodoro) · [Hábitos](#hábitos) · [Contagem regressiva e painel do projeto](#contagem-regressiva-e-painel-do-projeto)
   - [Finanças](#finanças) · [Dieta](#dieta) · [Estudos (editais)](#estudos-editais) · [TAF (testes físicos)](#taf-testes-físicos) · [Diário](#diário) · [Resumo](#resumo) · [Estatísticas](#estatísticas)
   - [Busca, paleta e atalhos](#busca-paleta-e-atalhos) · [Ícones (emojis)](#ícones-emojis) · [Aparência e idioma](#aparência-e-idioma)
-  - [Widget do celular](#widget-de-calendário-android) · [Mini calendário do PC](#mini-calendário-windows) · [Segundo plano, notificações e sons](#segundo-plano-notificações-e-sons) · [Configurações](#configurações)
+  - [Widget de calendário](#widget-de-calendário-android) · [Widgets Hoje, Hábitos e Água](#widgets-hoje-hábitos-e-água-android) · [Mini calendário do PC](#mini-calendário-windows) · [Segundo plano, notificações e sons](#segundo-plano-notificações-e-sons) · [Configurações](#configurações)
 - [Backup e troca de aparelho](#backup-e-troca-de-aparelho)
 
 ---
@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor. Para
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.12.0.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.13.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.12.0.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.13.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -72,7 +72,7 @@ Se aparecer um aviso do **Play Protect** ("app desconhecido"), toque em **Mais d
 - **Criar:** em cada tela, o botão azul no canto de cima diz o que cria (**+ Nova tarefa**, **+ Novo lançamento**, **+ Novo hábito**…). No celular é o **+** redondo embaixo.
 - **Editar e apagar qualquer coisa:** tudo o que você adiciona tem o **⋯** na própria linha (ou botão direito), com Editar e Deletar. Ao abrir para editar, o formulário tem a **lixeira** vermelha. Apagar mostra **Desfazer** por alguns segundos; o que não dá para desfazer pede confirmação.
 - **Desfazer e refazer:** `Ctrl+Z` e `Ctrl+Shift+Z` (ou `Ctrl+Y`) desfazem e refazem as últimas ações.
-- **Ligar e desligar módulos:** *Configurações → Funcionalidades* esconde os módulos que você não usa.
+- **Ligar e desligar módulos:** numa instalação nova, o app pergunta primeiro **"O que você quer usar?"** (quem atualiza não vê essa tela). Depois, *Configurações → Funcionalidades* esconde os módulos que você não usa.
 
 ---
 
@@ -209,6 +209,7 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 Valores em reais. As partes ficam nas **abas** do topo; o painel da esquerda escolhe o mês e mostra os gastos do mês.
 
 - **Lançamentos:** receitas e despesas com valor, data, descrição, categoria, cartão e observação. Veja por mês, ano ou período; filtre por categoria, tipo ou palavra. O **+** ao lado de cada dia cria um lançamento naquela data. **Arraste** pela alça (⠿) para mudar a ordem dos lançamentos do mesmo dia (sem filtros ligados). As caixinhas aparecem como "Guardado"/"Retirado", sem contar como gasto.
+- **Extrato do banco (OFX):** em Lançamentos, **⋯ → Importar extrato (OFX)** mostra uma prévia com caixinhas; o que já está lançado (mesma data, valor e descrição) ou se repete no arquivo vem desmarcado. A categoria é a do último lançamento com a mesma descrição, e o aviso final tem **Desfazer**. Num extrato de cartão de crédito a prévia pede o cartão, cada compra vai para a fatura do seu dia e os créditos (pagamento ou estorno) ficam de fora.
 - **Categorias:** as prontas (Alimentação, Mercado, Transporte, Moradia, Contas da casa, Saúde, Educação, Lazer, Compras, Assinaturas, Salário, Renda extra, Outros) e as suas, com **ícone**, cor e **limite por mês** (aviso a partir de 80%). Arraste para mudar a ordem.
 - **Cartões:** fechamento e vencimento, limite e quanto está disponível (conta o que falta pagar de cada fatura: o pagamento de uma fatura antiga não libera o limite das outras), **fatura de cada mês** (aberta, fechada, paga ou vencida), compras **parceladas** distribuídas nas faturas seguintes, **Pagar fatura** (em partes também; o pagamento não conta como gasto de novo). A compra conta no mês da fatura. Arquivar cartões.
 - **Contas fixas:** aluguel, internet, assinaturas, salário, mensais ou anuais, com início, fim e lembrete. Atrasadas e vencimentos do mês aparecem em destaque; **Pagar** (ou **Receber**) vira lançamento, e dá para desfazer.
@@ -279,6 +280,7 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 ### Estatísticas
 
 - **Visão geral:** tarefas, concluídas, listas e dias de uso; conclusão de hoje e total; **pontuação de conquista** com níveis; **medalhas** (Perseverança, Res perfice, Atenção plena, Autodisciplina).
+- **Revisão da semana:** tarefas concluídas, hábitos, gastos, estudo e humor de uma semana, com setas para voltar às anteriores; módulos desligados não aparecem.
 - **Tarefas:** concluídas por dia, semana ou mês; taxa de conclusão; no prazo, atrasadas e não concluídas; por lista, etiqueta, prioridade e tarefa.
 - **Foco:** curvas de Pomos e duração, detalhes, tendências, linha do tempo da semana, horários mais concentrados e grade anual.
 - **Hábitos:** status semanal.
@@ -287,7 +289,7 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 
 ### Busca, paleta e atalhos
 
-- **Busca** (`/`): tarefas, notas, etiquetas e listas, com filtros (listas, etiqueta, data, prioridade, tipo, status), busca nas listas arquivadas e **Salvar como filtro**.
+- **Busca** (`/`): tarefas, notas, etiquetas e listas, com filtros (listas, etiqueta, data, prioridade, tipo, status), busca nas listas arquivadas e **Salvar como filtro**. A tela de busca também acha, agrupados por módulo, itens de **Diário, Finanças, Hábitos, Dieta, Estudos** e anotações de Leituras (sem diferenciar acento e maiúscula); tocar abre o item. Módulo desligado ou bloqueado não aparece.
 - **Paleta de comandos** (`Ctrl+K`): ir para qualquer lista, área, módulo ou ação.
 - **Atalhos de teclado** (Windows): `?` mostra todos; em *Configurações → Atalhos* dá para **trocar as teclas** (inclusive sequências como `G` → `T`).
 
@@ -299,13 +301,21 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 
 ### Aparência e idioma
 
-- **Idioma:** Português ou Latina (*Configurações → Aparência → Idioma*). Os textos do próprio sistema (copiar, colar, seletores) ficam em português.
+- **Idioma:** Português do Brasil.
 - **Tema** claro, escuro ou seguindo o sistema; **11 séries de cores** e **cor personalizada**; estilo da interface **Plano** ou **Cartão**.
 - **Estilo:** 13 visuais para o app inteiro (Padrão, Bento, Neubrutalismo, Caderno, Linha do Tempo, Uma Coisa Por Vez, Jornada, Conversa, Terminal, Tinta, Vidro, Argila e Painel de Comando), em *Configurações → Aparência → Estilo*. No celular, cada estilo tem as próprias telas, o calendário e a barra de baixo, com o menu **Mais**.
 - **Temas prontos:** Padrão, Estudos, Trabalho, Noite, Natureza, Praia e Aconchego (cores, fundo e estilo de uma vez; tudo continua editável).
 - **Papel de parede:** 8 degradês (Amanhecer, Pôr do sol, Oceano, Floresta, Lavanda, Noite, Pêssego, Menta) ou uma **imagem sua**, com controle para **escurecer/clarear** e prévia ao vivo. Aparece atrás das listas, do Calendário e dos módulos.
 - **Fundo por lista e por área:** a lista usa o dela, senão o da lista-mãe, senão o da área, senão o do app ("Nenhum" deixa a lista lisa).
 - **Exibição:** contagem na barra lateral, **cor da lista** como faixa nas tarefas, estilo das concluídas (padrão ou riscado), **quando foi feito** (a hora do que foi concluído), mini calendário na barra lateral.
+
+### Compartilhar para o Ordo (Android)
+
+Em outro app, **Compartilhar → Ordo** um texto ou link: a adição rápida abre preenchida, na Caixa de entrada, para você conferir e salvar. O assunto vira o título e o link vai na descrição. Os símbolos e datas do texto recebido (`#`, `~`, `!`, "amanhã") ficam como texto.
+
+### Criar tarefa por voz (Android)
+
+Na adição rápida, o microfone escreve no campo o que você falar (datas, horas e prioridade são lidas como no texto digitado); você confere e salva. Só aparece se o aparelho tiver reconhecimento de voz. O áudio pode ir pela internet para o serviço do sistema; o Ordo não o grava nem guarda.
 
 ### Widget de calendário (Android)
 
@@ -314,6 +324,15 @@ Segure um espaço vazio da tela inicial → **Widgets** → **Ordo → Calendár
 - Escolha **Dia**, **Semana** ou **Mês** no próprio widget (cada widget guarda a sua escolha); **‹ ›** avançam e voltam, o título volta para hoje, o **+** cria uma tarefa e tocar num dia abre o app nele.
 - No modo **Dia**, cada compromisso fica tão alto quanto dura (um das 8h às 12h vira um bloco com início e fim): pequeno, o widget é uma lista; aumentando, os blocos crescem e ocupam o espaço todo. Quando o dia não cabe, a lista **rola** (Android 12 ou mais novo; antes disso, o que não cabe vira "+N").
 - Mostra também contas, faturas e parcelas das Finanças, conforme as opções do Calendário.
+
+### Widgets Hoje, Hábitos e Água (Android)
+
+No mesmo lugar do widget de calendário. Todos mudam de tamanho e seguem o tema claro ou escuro **do celular**.
+
+- **Hoje** (4x3): as tarefas de hoje e as atrasadas. Tocar no círculo **conclui sem abrir o app**; tocar no nome abre a tarefa.
+- **Hábitos** (4x2): um toque marca o dia, ou soma uma vez nos hábitos de quantidade. Os feitos vão para o fim.
+- **Água** (2x2): quanto você bebeu, a meta e o botão que soma um copo de 250 ml.
+- Desfazer é no app. Com o **app todo** bloqueado por PIN eles não mostram nada nem aceitam toques. Depois de atualizar o Ordo, abra o app uma vez.
 
 ### Mini calendário (Windows)
 
@@ -334,7 +353,7 @@ Ligue em *Configurações → Notificações → **Mini calendário*** (interrup
 
 Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 
-- **Conta:** conta local; **Sincronizar aparelhos**; **Gerar Backup** e **Importar backups locais**; **Backups automáticos** com **Restaurar**; **Exportar para Excel** e **Importar do Excel**.
+- **Conta:** conta local; **Sincronizar aparelhos**; **Gerar Backup** e **Importar backups locais**; **Backups automáticos** com **Restaurar**; **Backup em pasta** com senha; **Exportar para Excel** e **Importar do Excel**; **Bloqueio por PIN**.
 - **Funcionalidades:** ligar e desligar Calendário, Matriz, Hábitos (e suas configurações), Foco, Contagem regressiva, Finanças, Dieta, Estudos, TAF e Diário.
 - **Lista inteligente:** mostrar, esconder ou mostrar só se não estiver vazia, para cada smart list, Etiquetas e Filtros.
 - **Notificações:** notificações diárias e horário, lembrete constante, som do lembrete, bandeja, iniciar com o Windows e o interruptor do mini calendário.
@@ -343,7 +362,15 @@ Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 - **Mais configurações:** reconhecimento inteligente (datas, remover o texto reconhecido, etiquetas, links); padrões de tarefa (data, lembretes com hora e de dia inteiro, duração, prioridade, etiqueta, lista, posição de novas tarefas e da seção "Atrasadas"); mini calendário na barra lateral; modelos de tarefa.
 - **Integrações e Importação:** backup do TickTick (.csv), arquivos iCal (.ics) e calendários assinados (Feriados do Brasil e por URL).
 - **Atalhos:** a lista completa, com as teclas editáveis.
-- **Sobre:** versão do app.
+- **Sobre:** versão do app e **Avisar quando houver versão nova** (ligado de fábrica): uma vez por dia o Ordo consulta pela internet as [versões publicadas](https://github.com/FLucasF/Ordo/releases), sem enviar nada seu, e mostra um aviso com o botão **Ver versão**. Não baixa nem instala nada.
+
+### Bloqueio por PIN
+
+Em *Configurações → Conta → Bloqueio por PIN*, crie um PIN de 4 a 8 números. Ele fecha **Finanças e Diário** (ou o **app todo**) ao abrir e depois de 1 minuto fora do app (dá para mudar, de 1 a 60). A digital ou o Windows Hello também abrem.
+
+- Com o bloqueio ligado, os avisos de Finanças não dizem o que são, e gerar backup, exportar ou enviar para outro aparelho pede o PIN. No **app todo**, os outros avisos, o widget e o mini calendário também não mostram títulos.
+- **Esqueceu o PIN?** A digital ou a senha do aparelho permite criar outro. Sem nenhuma das duas **não há como recuperar**; o app avisa ao criar.
+- O bloqueio **esconde as telas, não criptografa o arquivo de dados**. O PIN e as opções valem só naquele aparelho: não vão no backup nem na sincronização.
 
 ---
 
@@ -351,6 +378,8 @@ Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 
 - **Configurações → Conta → Gerar Backup** salva um `.zip` com tudo, inclusive anexos e imagens. Em **Importar backups locais**, esse arquivo substitui os dados do aparelho (o app pede confirmação).
 - **Backups automáticos:** o app faz sozinho uma cópia por dia, sem os anexos, e guarda as 7 mais recentes. Elas ficam listadas em *Configurações → Conta → Backups automáticos*, com o botão **Restaurar**.
+- **Backup em pasta:** uma cópia por dia de tudo, com os anexos, fechada com senha, na pasta que você escolher (a do OneDrive no PC, por exemplo). Ligue em *Configurações → Conta → Backup em pasta*: escolha a pasta e crie a senha. Ficam as 7 mais recentes de cada aparelho. **Senha perdida é backup perdido:** ninguém abre o arquivo sem ela. Para restaurar, use **Restaurar** nessa tela ou abra o arquivo `.ordobak` em **Importar backups locais**. O backup roda com o Ordo aberto; se falhar, o app avisa. No Android, só aparecem as pastas que o sistema oferece no seletor.
+- Nenhum backup leva a ligação com os outros aparelhos. Restaurar mantém os aparelhos ligados: na próxima sincronização os dois se juntam, e vale a versão mais recente de cada item.
 - **Excel:** *Configurações → Conta → Exportar para Excel* gera uma planilha com uma aba por módulo (Tarefas, Hábitos, Lançamentos, Cartões, Faturas pagas, Empréstimos, Recebimentos, Caixinhas, Movimentações, Dieta, Diário, Estudos, TAF), com datas e valores em reais formatados. **Importar do Excel** traz **tarefas e lançamentos** (da planilha exportada ou de uma sua com as mesmas colunas), mostra uma **prévia** com os erros antes, **só acrescenta** e faz uma cópia de segurança antes.
 - **Sincronia automática (pelo Wi-Fi):** ligue o celular e o PC uma vez, e eles ficam iguais sozinhos.
   1. Abra o Ordo nos dois, no mesmo Wi-Fi. Num deles, toque no avatar → **Sincronizar aparelhos** → **Ligar a outro aparelho** e escolha o outro na lista (ou digite o endereço dele).
