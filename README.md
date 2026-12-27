@@ -4,7 +4,7 @@
 
 App pessoal de produtividade para **Windows** e **Android**, com o jeito de usar do TickTick e muito mais: tarefas, calendário, matriz de Eisenhower, Pomodoro, hábitos, contagem regressiva com painel de projeto, finanças, dieta, diário, resumo e estatísticas.
 
-Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a única consulta que o app faz sozinho é a de [versão nova](#configurações), que dá para desligar). Para levar os dados de um aparelho para outro, use a sincronização pelo Wi-Fi ou o backup (veja [Backup e troca de aparelho](#backup-e-troca-de-aparelho)).
+Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a única consulta que o app faz sozinho é a de [versão nova](#configurações), que dá para desligar; o [assistente](#assistente) baixa o modelo dele só se você pedir). Para levar os dados de um aparelho para outro, use a sincronização pelo Wi-Fi ou o backup (veja [Backup e troca de aparelho](#backup-e-troca-de-aparelho)).
 
 > Projeto pessoal e independente, sem ligação com o TickTick nem com a Appest. Nome e código são próprios; só o fluxo de uso foi inspirado no app original.
 
@@ -17,7 +17,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a ú
   - [Tarefas e listas](#tarefas-e-listas) · [Adição rápida](#adição-rápida) · [Detalhe da tarefa](#detalhe-da-tarefa) · [Lembretes e repetição](#lembretes-e-repetição) · [Visualizações](#visualizações) · [Smart lists, filtros e etiquetas](#smart-lists-filtros-e-etiquetas) · [Seleção em lote](#seleção-em-lote)
   - [Calendário](#calendário) · [Matriz de Eisenhower](#matriz-de-eisenhower) · [Foco (Pomodoro)](#foco-pomodoro) · [Hábitos](#hábitos) · [Contagem regressiva e painel do projeto](#contagem-regressiva-e-painel-do-projeto)
   - [Finanças](#finanças) · [Dieta](#dieta) · [Estudos (editais)](#estudos-editais) · [TAF (testes físicos)](#taf-testes-físicos) · [Diário](#diário) · [Resumo](#resumo) · [Estatísticas](#estatísticas)
-  - [Busca, paleta e atalhos](#busca-paleta-e-atalhos) · [Ícones (emojis)](#ícones-emojis) · [Aparência e idioma](#aparência-e-idioma)
+  - [Assistente](#assistente) · [Busca, paleta e atalhos](#busca-paleta-e-atalhos) · [Ícones (emojis)](#ícones-emojis) · [Aparência e idioma](#aparência-e-idioma)
   - [Widget de calendário](#widget-de-calendário-android) · [Widgets Hoje, Hábitos e Água](#widgets-hoje-hábitos-e-água-android) · [Mini calendário do PC](#mini-calendário-windows) · [Segundo plano, notificações e sons](#segundo-plano-notificações-e-sons) · [Configurações](#configurações)
 - [Backup e troca de aparelho](#backup-e-troca-de-aparelho)
 
@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a ú
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.14.0.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.15.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.14.0.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.15.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -286,6 +286,22 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 - **Hábitos:** status semanal.
 - **Estudos:** últimos 30 dias (questões, aproveitamento, horas e tópicos concluídos), questões e minutos de estudo por dia e cada disciplina com progresso, acertos e horas.
 - **TAF:** provas no índice, marcas e avaliações dos últimos 30 dias e a situação de cada prova.
+
+### Assistente
+
+Peça com as suas palavras e o Ordo faz: "gastei 30 no mercado", "dentista amanhã às 15:30", "quanto gastei esse mês?". É um modelo de linguagem pequeno (um programa que entende frases) que roda **dentro do aparelho**: o que você escreve não sai dele.
+
+- **Onde abrir:** no celular, no menu **Mais → Assistente** ou pelo widget; no computador, em *Configurações → Mais configurações*.
+- **Na primeira vez**, toque em **Baixar o modelo** (640 MB, uma vez só, de preferência no Wi-Fi).
+- **Nada muda sem você confirmar:** ele mostra o que entendeu, e você toca em **Salvar**, **Editar** ou **Cancelar**. Consultas são respondidas na hora.
+- **Por voz (Android):** toque no microfone e fale. A frase é enviada sozinha quando você termina, mas o **Salvar** continua sendo seu. O áudio pode ir pela internet para o serviço de voz do sistema.
+- **Widget (Android):** segure um espaço vazio da tela inicial → **Widgets → Ordo → Assistente**. A barra **Peça ao Ordo…** abre só uma janelinha por cima da tela inicial, e o microfone já começa ouvindo.
+- **Com PIN:** Finanças e Diário só aparecem depois do PIN; com o app todo bloqueado, a janelinha pede o PIN antes.
+- **Ele erra às vezes.** Nos nossos testes acertou cerca de 9 em cada 10 pedidos, e menos com frases bem diferentes. Confira antes de salvar e faça um pedido por vez.
+- **Aparelho:** ocupa cerca de 1 GB de memória enquanto está aberto. Indicado para celulares de 64 bits com 6 GB de memória ou mais.
+- Ele não mexe em PIN, backup nem sincronização, e não apaga nada de vez.
+
+O modelo é o [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), da Alibaba (licença Apache 2.0), ajustado para o Ordo.
 
 ### Busca, paleta e atalhos
 
