@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a ú
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.15.3.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.16.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.15.3.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.16.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -292,8 +292,9 @@ Acompanhe as provas de um teste de aptidão física até chegar ao índice.
 Peça com as suas palavras e o Ordo faz: "gastei 30 no mercado", "dentista amanhã às 15:30", "quanto gastei esse mês?". É um modelo de linguagem pequeno (um programa que entende frases) que roda **dentro do aparelho**: o que você escreve não sai dele.
 
 - **Onde abrir:** no celular, no menu **Mais → Assistente** ou pelo widget; no computador, em *Configurações → Mais configurações*.
-- **Na primeira vez**, toque em **Baixar o modelo** (640 MB, uma vez só, de preferência no Wi-Fi).
+- **Na primeira vez**, toque em **Baixar o modelo** (640 MB, de preferência no Wi-Fi). Só é preciso baixar de novo quando uma versão do Ordo traz um modelo novo, como a 1.16.0; o antigo é apagado sozinho.
 - **Nada muda sem você confirmar:** ele mostra o que entendeu, e você toca em **Salvar**, **Editar** ou **Cancelar**. Consultas são respondidas na hora.
+- **Corrija falando:** com o cartão ainda aberto, diga o que mudar: "muda para 12h", "tira a repetição", "isso é um hábito". Depois de salvar, ele não lembra mais do pedido.
 - **Se faltar algo, ele pergunta:** "marcar reunião com o chefe" → "Para quando?". Responda só o que falta ("sexta às 10h"), ou diga "cancela".
 - **Confira antes de salvar:** o que ele ouviu e não aproveitou aparece como "Não usei: …". Para apagar, o botão é vermelho e diz **Excluir**.
 - **Só cuida do Ordo:** pedidos de fora ("faz um pix", "conta uma piada") ele recusa. Se a frase não combina com nada do app, ele pergunta o que você quer.
@@ -302,7 +303,7 @@ Peça com as suas palavras e o Ordo faz: "gastei 30 no mercado", "dentista amanh
 - **Por voz (Android):** toque no microfone e fale. A frase é enviada sozinha quando você termina, mas o **Salvar** continua sendo seu. O áudio pode ir pela internet para o serviço de voz do sistema.
 - **Widget (Android):** segure um espaço vazio da tela inicial → **Widgets → Ordo → Assistente**. A barra **Peça ao Ordo…** abre só uma janelinha por cima da tela inicial, e o microfone já começa ouvindo.
 - **Com PIN:** Finanças e Diário só aparecem depois do PIN; com o app todo bloqueado, a janelinha pede o PIN antes.
-- **Ele erra às vezes.** Nos nossos testes acertou cerca de 9 em cada 10 pedidos, e menos com frases bem diferentes. Confira antes de salvar e faça um pedido por vez.
+- **Ele erra às vezes.** Nos nossos testes acertou cerca de 95 em cada 100 pedidos, com frases escritas para o teste; com o seu jeito de falar pode ser menos. Confira antes de salvar e faça um pedido por vez.
 - **Aparelho:** ocupa cerca de 1 GB de memória enquanto está aberto. Indicado para celulares de 64 bits com 6 GB de memória ou mais.
 - Ele não mexe em PIN, backup nem sincronização, e não apaga nada de vez.
 
