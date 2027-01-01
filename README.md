@@ -15,7 +15,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a ú
 - [Primeiros passos](#primeiros-passos)
 - [Todas as funcionalidades](#todas-as-funcionalidades)
   - [Tarefas e listas](#tarefas-e-listas) · [Adição rápida](#adição-rápida) · [Detalhe da tarefa](#detalhe-da-tarefa) · [Lembretes e repetição](#lembretes-e-repetição) · [Visualizações](#visualizações) · [Smart lists, filtros e etiquetas](#smart-lists-filtros-e-etiquetas) · [Seleção em lote](#seleção-em-lote)
-  - [Calendário](#calendário) · [Matriz de Eisenhower](#matriz-de-eisenhower) · [Foco (Pomodoro)](#foco-pomodoro) · [Hábitos](#hábitos) · [Contagem regressiva e painel do projeto](#contagem-regressiva-e-painel-do-projeto)
+  - [Calendário](#calendário) · [Matriz de Eisenhower](#matriz-de-eisenhower) · [Foco (Pomodoro)](#foco-pomodoro) · [Hábitos](#hábitos) · [Metas](#metas) · [Contagem regressiva e painel do projeto](#contagem-regressiva-e-painel-do-projeto)
   - [Finanças](#finanças) · [Dieta](#dieta) · [Estudos (editais)](#estudos-editais) · [TAF (testes físicos)](#taf-testes-físicos) · [Diário](#diário) · [Resumo](#resumo) · [Estatísticas](#estatísticas)
   - [Assistente](#assistente) · [Busca, paleta e atalhos](#busca-paleta-e-atalhos) · [Ícones (emojis)](#ícones-emojis) · [Aparência e idioma](#aparência-e-idioma)
   - [Widget de calendário](#widget-de-calendário-android) · [Widgets Hoje, Hábitos e Água](#widgets-hoje-hábitos-e-água-android) · [Mini calendário do PC](#mini-calendário-windows) · [Segundo plano, notificações e sons](#segundo-plano-notificações-e-sons) · [Configurações](#configurações)
@@ -27,7 +27,7 @@ Os dados ficam **só no seu aparelho**: não tem conta, login nem servidor (a ú
 
 ### Baixar e instalar (jeito fácil)
 
-1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.16.2.exe`**.
+1. Abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e baixe o **`OrdoSetup-1.17.0.exe`**.
 2. Dê dois cliques no arquivo baixado.
 3. O Windows pode mostrar o aviso azul do **SmartScreen** ("O Windows protegeu o computador"), porque o instalador não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 4. Siga o instalador: **Avançar → Instalar → Concluir**. Ele não pede senha de administrador e cria o atalho **Ordo** no menu Iniciar. Se você marcar a opção, cria também na área de trabalho.
@@ -51,7 +51,7 @@ Funciona no Android 7.0 ou mais novo.
 
 ### Baixar e instalar (jeito fácil)
 
-1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.16.2.apk`** para baixar.
+1. **No celular**, abra a página de [**Releases**](https://github.com/FLucasF/Ordo/releases/latest) e toque em **`Ordo-1.17.0.apk`** para baixar.
 2. Quando terminar, toque na notificação do download, ou abra o app **Arquivos → Downloads** e toque no arquivo.
 3. O Android avisa que, por segurança, o app de onde você está instalando (Chrome ou Arquivos) não pode instalar apps. Toque em **Configurações**, ligue **Permitir desta fonte** e volte.
 4. Toque em **Instalar** e depois em **Abrir**.
@@ -68,7 +68,7 @@ Se aparecer um aviso do **Play Protect** ("app desconhecido"), toque em **Mais d
 
 ## Primeiros passos
 
-- A tela inicial é **Hoje**. No Windows, a **barra de ícones** à esquerda leva aos módulos (Tarefas, Calendário, Matriz, Hábitos, Contagem, Foco, Finanças, Dieta, Diário, Estatísticas) e a **barra lateral** mostra smart lists, listas, áreas, filtros e etiquetas. No celular, tudo fica na gaveta **☰**.
+- A tela inicial é **Hoje**. No Windows, a **barra de ícones** à esquerda leva aos módulos (Tarefas, Calendário, Matriz, Hábitos, Metas, Contagem, Foco, Finanças, Dieta, Diário, Estatísticas) e a **barra lateral** mostra smart lists, listas, áreas, filtros e etiquetas. No celular, tudo fica na gaveta **☰**.
 - **Criar:** em cada tela, o botão azul no canto de cima diz o que cria (**+ Nova tarefa**, **+ Novo lançamento**, **+ Novo hábito**…). No celular é o **+** redondo embaixo.
 - **Editar e apagar qualquer coisa:** tudo o que você adiciona tem o **⋯** na própria linha (ou botão direito), com Editar e Deletar. Ao abrir para editar, o formulário tem a **lixeira** vermelha. Apagar mostra **Desfazer** por alguns segundos; o que não dá para desfazer pede confirmação.
 - **Desfazer e refazer:** `Ctrl+Z` e `Ctrl+Shift+Z` (ou `Ctrl+Y`) desfazem e refazem as últimas ações.
@@ -155,6 +155,7 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 - **Tarefa, Evento ou Nota:** o cartão de criar (e o **+** no celular) começa com essa escolha, e lembra a última enquanto o app está aberto.
   - **Evento** fica **só no calendário**: não aparece em Hoje, Próximos 7 dias, nas listas, na Matriz nem na busca de tarefas, e não tem "concluir". Serve para rotinas e compromissos (academia, aula, consulta).
   - Tem dia, horário, **repetição**, cor (verde se você não escolher outra), **lembrete** (em cada repetição, sem os botões Concluído/Adiar) e descrição.
+  - **Ligado a um hábito:** em **Mais opções** (ou ao editar o evento), escolha o **Hábito**. Tocando no evento aparece **Feito**, que marca o hábito naquele dia; **Desfazer** tira. O evento fica riscado nos dias em que o hábito foi feito, também se você marcar em Hábitos. Dias que ainda não chegaram não têm o botão, e o hábito que acompanha a água não entra.
   - No calendário aparece com o ícone 📅. No popup de detalhes, **⋮ → Transformar em tarefa** (ou, numa tarefa sem subtarefas, **Transformar em evento**), com Desfazer.
 - **Cores e rótulos:** escolha a cor da tarefa (arco-íris **+** para qualquer cor) e dê nome às cores no ✎ ("Faculdade", "Academia").
 - **Insights de tempo:** horas do período por rótulo, lista, etiqueta ou tipo, e horas por dia.
@@ -183,13 +184,23 @@ Selecione várias tarefas (Ctrl/Shift + clique no PC; no celular, segure → **S
 ### Hábitos
 
 - Crie da **galeria** (Vida, Saúde, Exercício, Mente: 60 prontos) ou do zero, com **ícone** (emoji), **cor**, frase motivacional, frequência (diária, X vezes por semana, a cada N dias), meta (**conquistar tudo** ou **uma quantidade**, com unidade e passo), modo de marcar (automático, manual, completar tudo), data de início, dias de meta, **seção** (manhã, tarde, noite, outros ou uma sua), **etiquetas** (as mesmas das tarefas, mostradas ao lado dos totais) e lembretes.
-- Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota). Ao lado dos totais (e em Hoje) aparece o **último check-in**, como **✓ Ontem, 21:55**, e passar o mouse num círculo mostra a hora daquele dia.
-- **Detalhe:** registros do mês, total de check-ins, taxa mensal, sequência atual, **mapa do ano**, log com os pensamentos de cada check-in.
-- **Arraste** pela alça (⠿) para mudar a ordem dentro da seção. Com **Ordenar por status**, a ordem muda entre os que faltam ou entre os feitos. Na **visão em cartão**, arraste o cartão (no celular, segure e arraste; soltar sem mover abre o menu). Em **Hoje**, os hábitos seguem essa mesma ordem.
+- Marque o dia no círculo; um dia já marcado abre o menu (desfazer, pular, não alcançado, registrar como foi, com humor e nota). Ao lado dos totais aparece o **último check-in**, como **✓ Ontem, 21:55**, e passar o mouse num círculo mostra a hora daquele dia.
+- **Detalhe:** registros do mês, total de check-ins, taxa mensal, sequência atual, **recorde**, **mapa do ano**, log com os pensamentos de cada check-in.
+- **Tolerância de faltas:** escolha quantas faltas, no total, a sequência aguenta (o padrão é nenhuma). O detalhe mostra as **faltas restantes** e avisa quando faltar hoje quebra a sequência. Num hábito de X vezes por semana, cada vez que ficou devendo conta como uma falta. Mudar a tolerância recalcula a sequência pelo histórico; o recorde não diminui.
+- **Quantos faltam:** cada dia da faixa de dias mostra, em vermelho, quantos hábitos ficaram sem fazer.
+- **Arraste** pela alça (⠿) para mudar a ordem dentro da seção. Com **Ordenar por status**, a ordem muda entre os que faltam ou entre os feitos. Na **visão em cartão**, arraste o cartão (no celular, segure e arraste; soltar sem mover abre o menu).
 - **Várias vezes por dia:** o hábito mostra um contador (3/8) e cada toque soma uma; segure para **Tirar uma**. Um hábito **Beber água** acompanha a água registrada na Dieta, com a mesma meta.
 - **Leituras:** livros e outras leituras com plano, meta de tempo por dia, anotações e ligações com tarefas e hábitos.
-- Mostrar em "Hoje" e "Próximos 7 dias" (lá, só o círculo marca; tocar no nome não sai da lista), ordenar por status, visão em cartão ou lista, arquivar, **exportar** (CSV).
-- **Hábito em destaque no menu:** no celular, é o primeiro botão da gaveta ☰, com o progresso do dia ("4 de 12 hoje"); no Windows, o ícone fica sempre colorido na barra.
+- Os hábitos ficam só nesta área, fora de Hoje e das listas de tarefas. Ordenar por status, visão em cartão ou lista, arquivar, **exportar** (CSV).
+- **Hábito em destaque no menu:** no Windows, o ícone fica sempre colorido na barra.
+
+### Metas
+
+- Metas de médio e longo prazo, separadas em **ramos** (Profissional, Saúde…). Cada ramo tem **degraus**, da base ao topo, e cada degrau pode ter subtópicos em quantos níveis você quiser.
+- Dois modos: **Tópicos** (lista aninhada) e **Pirâmide** (o primeiro degrau é a base).
+- **Estado:** a fazer, em andamento ou conquistada. A conquistada fica riscada, com a data. Cada meta tem **anotações**, e o progresso (3/29) conta as conquistadas.
+- O menu **⋯** de cada item tem novo subtópico, mudar de nível, mover, editar e excluir (pede confirmação e dá para desfazer).
+- No teclado: **Enter** cria o próximo, **Tab** e **Shift+Tab** mudam o nível. No celular há botões para isso.
 
 ### Contagem regressiva e painel do projeto
 
@@ -377,7 +388,7 @@ Ligue em *Configurações → Notificações → **Mini calendário*** (interrup
 Abra pelo avatar (canto superior esquerdo) → **Configurações**. As abas:
 
 - **Conta:** conta local; **Sincronizar aparelhos**; **Gerar Backup** e **Importar backups locais**; **Backups automáticos** com **Restaurar**; **Backup em pasta** com senha; **Exportar para Excel** e **Importar do Excel**; **Bloqueio por PIN**.
-- **Funcionalidades:** ligar e desligar Calendário, Matriz, Hábitos (e suas configurações), Foco, Contagem regressiva, Finanças, Dieta, Estudos, TAF e Diário.
+- **Funcionalidades:** ligar e desligar Calendário, Matriz, Hábitos (e suas configurações), Metas, Foco, Contagem regressiva, Finanças, Dieta, Estudos, TAF e Diário.
 - **Lista inteligente:** mostrar, esconder ou mostrar só se não estiver vazia, para cada smart list, Etiquetas e Filtros.
 - **Notificações:** notificações diárias e horário, lembrete constante, som do lembrete, bandeja, iniciar com o Windows e o interruptor do mini calendário.
 - **Data e hora:** formato de data (31/12/2026, 12/31/2026 ou 2026/12/31), 24 ou 12 horas, início da semana, números da semana, escolher fuso ao definir a hora.
@@ -403,7 +414,7 @@ Em *Configurações → Conta → Bloqueio por PIN*, crie um PIN de 4 a 8 númer
 - **Backups automáticos:** o app faz sozinho uma cópia por dia, sem os anexos, e guarda as 7 mais recentes. Elas ficam listadas em *Configurações → Conta → Backups automáticos*, com o botão **Restaurar**.
 - **Backup em pasta:** uma cópia por dia de tudo, com os anexos, fechada com senha, na pasta que você escolher (a do OneDrive no PC, por exemplo). Ligue em *Configurações → Conta → Backup em pasta*: escolha a pasta e crie a senha. Ficam as 7 mais recentes de cada aparelho. **Senha perdida é backup perdido:** ninguém abre o arquivo sem ela. Para restaurar, use **Restaurar** nessa tela ou abra o arquivo `.ordobak` em **Importar backups locais**. O backup roda com o Ordo aberto; se falhar, o app avisa. No Android, só aparecem as pastas que o sistema oferece no seletor.
 - Nenhum backup leva a ligação com os outros aparelhos. Restaurar mantém os aparelhos ligados: na próxima sincronização os dois se juntam, e vale a versão mais recente de cada item.
-- **Excel:** *Configurações → Conta → Exportar para Excel* gera uma planilha com uma aba por módulo (Tarefas, Hábitos, Lançamentos, Cartões, Faturas pagas, Empréstimos, Recebimentos, Caixinhas, Movimentações, Dieta, Diário, Estudos, TAF), com datas e valores em reais formatados. **Importar do Excel** traz **tarefas e lançamentos** (da planilha exportada ou de uma sua com as mesmas colunas), mostra uma **prévia** com os erros antes, **só acrescenta** e faz uma cópia de segurança antes.
+- **Excel:** *Configurações → Conta → Exportar para Excel* gera uma planilha com uma aba por módulo (Tarefas, Hábitos, Lançamentos, Cartões, Faturas pagas, Empréstimos, Recebimentos, Caixinhas, Movimentações, Dieta, Diário, Estudos, TAF, Leituras, Metas de longo prazo), com datas e valores em reais formatados. **Importar do Excel** traz **tarefas e lançamentos** (da planilha exportada ou de uma sua com as mesmas colunas), mostra uma **prévia** com os erros antes, **só acrescenta** e faz uma cópia de segurança antes.
 - **Sincronia automática (pelo Wi-Fi):** ligue o celular e o PC uma vez, e eles ficam iguais sozinhos.
   1. Abra o Ordo nos dois, no mesmo Wi-Fi. Num deles, toque no avatar → **Sincronizar aparelhos** → **Ligar a outro aparelho** e escolha o outro na lista (ou digite o endereço dele).
   2. Os **dois mostram um número de 6 dígitos**. Confira se é o mesmo e toque em **Ligar** nos dois.
